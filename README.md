@@ -1,4 +1,12 @@
 # Galileo
+
+> **What I built:** Galileo is my fork of NanoClaw. Everything in `src/galileo/` is mine:
+> a Neo4j memory layer with hybrid search and temporal decay, entity extraction with a local
+> Qwen model, an Anthropic-to-OpenAI API translator so agents can run on LM Studio, per-chat
+> routing (`LOCAL_FIRST` / `LOCAL_ONLY` / `CLAUDE_ONLY`) and nightly Obsidian consolidation.
+> Most of the debugging was about making local models fail safely: timeouts, runaway
+> tool loops, truncated JSON and `<think>` tags leaking into output.
+
 <!-- token-count --><!-- /token-count -->
 A personal AI assistant with knowledge graph memory, local model routing, and Obsidian integration. Built on [NanoClaw](https://github.com/qwibitai/nanoclaw) — agents run securely in their own containers via the Claude Agent SDK.
 
